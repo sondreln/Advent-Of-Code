@@ -1,3 +1,4 @@
+// Day 1: https://adventofcode.com/2026/day/1
 use std::cmp::Reverse;
 use std::collections::HashMap;
 

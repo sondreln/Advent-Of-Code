@@ -18,14 +18,13 @@ fn main() {
 mod tests {
     use super::*;
 
-    // Paste the puzzle's example between the quotes. The \ skips the first newline.
     const EXAMPLE: &str = "\
 roygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbv
 ";
 
     #[test]
     fn part1_example() {
-        assert_eq!(part1(EXAMPLE), 0); // replace 0 with the expected answer
+        assert_eq!(part1(EXAMPLE), 0);
     }
 
     #[test]
