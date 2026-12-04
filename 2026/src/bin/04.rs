@@ -13,7 +13,7 @@ fn min_instructions(s: &str) -> i64 {
     let n: usize = s.len();
     for p in 1..=n {
         if fits(s, p) {
-            return p as i64
+            return p as i64;
         }
     }
 
@@ -27,10 +27,10 @@ fn fits(s: &str, p: usize) -> bool {
             continue;
         }
         let k: usize = i % p;
-        if slot[k].is_none(){
+        if slot[k].is_none() {
             slot[k] = Some(c);
         } else if slot[k] != Some(c) {
-            return false
+            return false;
         }
     }
     true

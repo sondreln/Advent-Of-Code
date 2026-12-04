@@ -25,17 +25,17 @@ fn part2(input: &str) -> i64 {
         let i = "roygbv".find(c).unwrap();
         counts[i] += 1;
     }
-        for _ in 0..input.trim().len() {
-            for k in 0..6 {
-                let t: usize = (current + 6 - k) % 6;
-                if counts[t] > 0 {
-                    counts[t] -= 1;
-                    count += 6 - k;
-                    current = t;
-                    break;
-                }
+    for _ in 0..input.trim().len() {
+        for k in 0..6 {
+            let t: usize = (current + 6 - k) % 6;
+            if counts[t] > 0 {
+                counts[t] -= 1;
+                count += 6 - k;
+                current = t;
+                break;
             }
         }
+    }
 
     count as i64
 }

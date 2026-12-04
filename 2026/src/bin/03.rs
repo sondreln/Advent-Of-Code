@@ -16,10 +16,10 @@ fn part1(input: &str) -> i64 {
                 continue;
             }
 
-            let max_k = (rows - 1 - r).min(cols - 1 -c);
+            let max_k = (rows - 1 - r).min(cols - 1 - c);
             for k in 1..=max_k {
                 // if the other three corners are trees, count += 1
-                if grid[r][c + k] == b'#' && grid[r + k][c] == b'#' && grid[r+k][c+k] == b'#' {
+                if grid[r][c + k] == b'#' && grid[r + k][c] == b'#' && grid[r + k][c + k] == b'#' {
                     count += 1;
                 }
             }
@@ -46,7 +46,7 @@ fn part2(input: &str) -> i64 {
             if r1 == r2 && c1 == c2 {
                 continue;
             }
-            
+
             let (dr, dc) = (r2 - r1, c2 - c1);
             // build c and d from w = (dc, -dr)
             let c: (i32, i32) = (r2 + dc, c2 - dr);
@@ -58,7 +58,6 @@ fn part2(input: &str) -> i64 {
             }
         }
     }
-
 
     count / 4
 }
