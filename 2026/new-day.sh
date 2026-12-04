@@ -32,17 +32,20 @@ fn main() {
 mod tests {
     use super::*;
 
-    const EXAMPLE: &str = "\\
+    const EXAMPLE1: &str = "\\
+";
+
+    const EXAMPLE2: &str = "\\
 ";
 
     #[test]
     fn part1_example() {
-        assert_eq!(part1(EXAMPLE), 0);
+        assert_eq!(part1(EXAMPLE1), 0);
     }
 
     #[test]
     fn part2_example() {
-        assert_eq!(part2(EXAMPLE), 0);
+        assert_eq!(part2(EXAMPLE2), 0);
     }
 }
 EOF
