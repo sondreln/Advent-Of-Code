@@ -37,11 +37,7 @@ fn fits(s: &str, p: usize) -> bool {
 }
 
 fn part2(input: &str) -> i64 {
-    let mut line: String = String::new();
-    for lines in input.lines() {
-        line.push_str(lines);
-    }
-
+    let line: String = input.lines().collect::<String>();
     min_instructions(line.trim())
 }
 
